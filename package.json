@@ -1,0 +1,28 @@
+{
+  "name": "-firebase-notify-demo",
+  "version": "1.0.0",
+  "description": "A Node.js + Express app to send Firebase Cloud Messaging (FCM) notifications.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1253William/-firebase-notify-demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/1253William/-firebase-notify-demo/issues"
+  },
+  "homepage": "https://github.com/1253William/-firebase-notify-demo#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "firebase-admin": "^13.6.0",
+    "nodemon": "^3.1.10"
+  }
+}
